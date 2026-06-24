@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "coordshud",
+  "version": "1.0.0",
+  "name": "CoordsHUD",
+  "description": "Press Keypad 6 to open a GUI showing your coordinates. Client-side only.",
+  "authors": ["EventMod"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.coordshud.CoordsHudMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.4"
+  }
+}
